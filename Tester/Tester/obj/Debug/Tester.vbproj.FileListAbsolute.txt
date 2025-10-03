@@ -1,0 +1,12 @@
+G:\Tester\Tester\bin\Debug\Tester.exe.config
+G:\Tester\Tester\bin\Debug\Tester.exe
+G:\Tester\Tester\bin\Debug\Tester.pdb
+G:\Tester\Tester\bin\Debug\Tester.xml
+G:\Tester\Tester\obj\Debug\Tester.vbprojAssemblyReference.cache
+G:\Tester\Tester\obj\Debug\Tester.Form1.resources
+G:\Tester\Tester\obj\Debug\Tester.Resources.resources
+G:\Tester\Tester\obj\Debug\Tester.vbproj.GenerateResource.cache
+G:\Tester\Tester\obj\Debug\Tester.vbproj.CoreCompileInputs.cache
+G:\Tester\Tester\obj\Debug\Tester.exe
+G:\Tester\Tester\obj\Debug\Tester.xml
+G:\Tester\Tester\obj\Debug\Tester.pdb
